@@ -58,7 +58,6 @@ Please note that the Application utilizes third-party services that have their o
 *   [InMobi](https://www.inmobi.com/mweb/yes-privacy)
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-*   [AppLovin](https://www.applovin.com/privacy/)
 *   [Godot](https://godotengine.org/privacy-policy)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
