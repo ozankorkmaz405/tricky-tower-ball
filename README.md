@@ -52,7 +52,7 @@ Data protection laws in other countries may differ from those in your jurisdicti
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
 *   [AdMob](https://policies.google.com/technologies/partner-sites)
-*   [Appodeal](https://appodeal.com/privacy-policy/)
+*   [Yodo1 MAS](https://gamepolicy.yodo1.com/privacy_policy_en.html)
 *   [Unity Ads](https://unity3d.com/legal/privacy-policy)
 *   [Yandex](https://yandex.com/legal/international_ads_privacy_policy/en/)
 *   [InMobi](https://www.inmobi.com/mweb/yes-privacy)
